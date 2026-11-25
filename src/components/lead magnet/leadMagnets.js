@@ -70,4 +70,13 @@ export const leadMagnetsData = [
     imageSrc: "/img/brand-pos-thumb.png",
     magnetId: "brand-pos-matrix",
   },
+  {
+    path: "optimizing-shopify-for-ai",
+    title: "Optimizing your Shopify for AI",
+    description:
+      "AI Agents literally skip traditional search and makes purchases on behalf of consumers. Get ahead of the trend.",
+    creatorName: "Nathan Lee",
+    imageSrc: "/img/shopify-for-ai.gif",
+    magnetId: "shopify-for-ai",
+  },
 ];

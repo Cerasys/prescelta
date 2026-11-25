@@ -8,12 +8,13 @@ I post weekly on [YouTube](https://youtube.com/@nathanbelee). Here's our full li
 
 
 ### Resources
-* **[True Classic's $250M Funnel](/true-classic-blueprint)**
 * **[Drop Day Blueprint](/drop-day-blueprint)**
 * **[Creating Amazing Ecom Offers for your Ads in 2026](/ecom-offers-2026)**
-* **[@MegSquat's Full $2M Funnel](/meg-squats-breakdown)**
 * **[Small Budget Meta 2026 Campaign Framework](/small-budget-campaign)**
 * **[Email Deliverability Calculator](https://docs.google.com/spreadsheets/d/1dDxaTsk7IQ1shMrypvmRePgCZ7UAQI-gcl1jLmMsB6o/edit?usp=sharing)**
+* **[Optimizing Shopify for ChatGPT Crawlers](/optimizing-shopify-for-ai)**
+* **[True Classic's $250M Funnel](/true-classic-blueprint)**
+* **[@MegSquat's Full $2M Funnel](/meg-squats-breakdown)**
 * **[FTC Guidelines for Sponsorships](https://www.ftc.gov/system/files/documents/plain-language/1001a-influencer-guide-508_1.pdf)**
 
 
