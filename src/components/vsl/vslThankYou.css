@@ -1,0 +1,365 @@
+/* Page Wrapper & Ambient Dark Backdrop */
+.ty-page {
+  min-height: 100vh;
+  background-color: #0a0a0b;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 64px 24px 96px;
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial,
+    sans-serif;
+  background: radial-gradient(
+    circle at top center,
+    #1c1c1f 0%,
+    #0d0d0e 45%,
+    #050505 100%
+  );
+  background-attachment: fixed;
+  box-sizing: border-box;
+}
+
+/* 1. Header */
+.ty-header {
+  max-width: 860px;
+  width: 100%;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.ty-eyebrow {
+  display: inline-block;
+  font-size: 1.5rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: #d4d4d8;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 8px 18px;
+  border-radius: 9999px;
+  margin: 0 0 24px;
+}
+
+.ty-headline {
+  font-size: 3.6rem;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 1.12;
+  margin: 0 0 18px;
+  background: linear-gradient(to bottom right, #ffffff, #a1a1aa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+@media (min-width: 768px) {
+  .ty-headline {
+    font-size: 5rem;
+  }
+}
+
+.ty-subheadline {
+  color: #ececec;
+  font-size: 1.8rem;
+  line-height: 1.6;
+  max-width: 620px;
+  margin: 0 auto;
+}
+
+@media (min-width: 768px) {
+  .ty-subheadline {
+    font-size: 2rem;
+  }
+}
+
+/* 2. Thank-You Video Section with Ambient Glow */
+.ty-video-section {
+  position: relative;
+  max-width: 920px;
+  width: 100%;
+  margin-bottom: 64px;
+}
+
+.ty-video-section::before {
+  content: "";
+  position: absolute;
+  inset: -16px;
+  background: linear-gradient(
+    to top right,
+    rgba(59, 130, 246, 0.14),
+    rgba(168, 85, 247, 0.14)
+  );
+  border-radius: 32px;
+  filter: blur(48px);
+  z-index: 0;
+  pointer-events: none;
+}
+
+.ty-video-card {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow:
+    0 30px 60px -15px rgba(0, 0, 0, 0.8),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  padding: 12px;
+  border-radius: 24px;
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  box-sizing: border-box;
+}
+
+.ty-video-wrapper-inner {
+  position: relative;
+  width: 100%;
+  height: 0;
+  padding-bottom: 56.25%;
+  border-radius: 14px;
+  overflow: hidden;
+  background-color: #050505;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.4);
+}
+
+.ty-video-player {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.ty-video-placeholder {
+  position: absolute;
+  inset: 0;
+  padding: 28px 24px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.ty-placeholder-tag {
+  font-size: 1.3rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #a1a1aa;
+  margin-bottom: 10px;
+}
+
+.ty-placeholder-title {
+  font-size: 2.4rem;
+  font-weight: 700;
+  margin: 0 0 10px;
+  color: #ffffff;
+}
+
+.ty-placeholder-copy {
+  font-size: 1.6rem;
+  line-height: 1.5;
+  color: #d4d4d8;
+  max-width: 520px;
+  margin: 0;
+}
+
+.ty-placeholder-copy code {
+  font-size: 1.45rem;
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.08);
+  padding: 2px 6px;
+  border-radius: 6px;
+}
+
+/* Side-by-Side Row on Desktop, Stacked on Mobile */
+.ty-split-row {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 1180px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 28px;
+  align-items: start;
+}
+
+@media (min-width: 900px) {
+  .ty-split-row {
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+    gap: 32px;
+  }
+}
+
+/* 3. Glassmorphism Cards (Socials & FAQ) */
+.ty-glass-card {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: inset 0 -4px 12px rgba(255, 255, 255, 0.14);
+  padding: 36px 24px;
+  border-radius: 24px;
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  box-sizing: border-box;
+}
+
+@media (min-width: 768px) {
+  .ty-glass-card {
+    padding: 40px 32px;
+  }
+}
+
+.ty-card-title {
+  font-size: 2.8rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.2;
+  margin: 0 0 10px;
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  .ty-card-title {
+    font-size: 3.2rem;
+  }
+}
+
+.ty-card-description {
+  color: #ececec;
+  font-size: 1.7rem;
+  line-height: 1.5;
+  max-width: 560px;
+  margin: 0 auto 28px;
+  text-align: center;
+}
+
+/* Branded Pill Buttons */
+.ty-social-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.ty-social-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  max-width: 320px;
+  padding: 16px 26px;
+  border-radius: 9999px;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 1.6rem;
+  text-decoration: none !important;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  box-sizing: border-box;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.ty-social-btn--ig {
+  background: rgba(225, 48, 108, 0.88);
+  border: 1px solid rgba(244, 114, 182, 0.55);
+  box-shadow:
+    0 4px 14px rgba(225, 48, 108, 0.4),
+    0 20px 40px -10px rgba(0, 0, 0, 0.5);
+}
+
+.ty-social-btn--ig:hover {
+  background: #ec4899;
+  border-color: rgba(251, 207, 232, 0.85);
+  color: #000000;
+  transform: translateY(-3px);
+  box-shadow:
+    0 6px 20px rgba(236, 72, 153, 0.6),
+    0 25px 50px -12px rgba(0, 0, 0, 0.7);
+}
+
+.ty-social-btn--yt {
+  background: rgba(220, 38, 38, 0.88);
+  border: 1px solid rgba(248, 113, 113, 0.55);
+  box-shadow:
+    0 4px 14px rgba(220, 38, 38, 0.4),
+    0 20px 40px -10px rgba(0, 0, 0, 0.5);
+}
+
+.ty-social-btn--yt:hover {
+  background: #ef4444;
+  border-color: rgba(254, 202, 202, 0.85);
+  color: #000000;
+  transform: translateY(-3px);
+  box-shadow:
+    0 6px 20px rgba(239, 68, 68, 0.6),
+    0 25px 50px -12px rgba(0, 0, 0, 0.7);
+}
+
+.ty-social-btn:active {
+  transform: translateY(-1px);
+}
+
+/* FAQ Accordion */
+.ty-faq-list {
+  text-align: left;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.ty-faq-item {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.ty-faq-trigger {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 4px;
+  background: transparent;
+  border: 0;
+  color: #ffffff;
+  font-size: 1.8rem;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+}
+
+.ty-faq-toggle {
+  font-size: 2.2rem;
+  line-height: 1;
+  color: #d4d4d8;
+  flex-shrink: 0;
+}
+
+.ty-faq-answer {
+  margin: 0;
+  padding: 0 4px 20px;
+  font-size: 1.65rem;
+  line-height: 1.6;
+  color: #ececec;
+}
+.ty-social-media-wrap {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 16px;
+  overflow: hidden;
+  margin-bottom: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background-color: #050505;
+}
+
+.ty-social-media {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}

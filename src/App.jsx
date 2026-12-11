@@ -30,6 +30,8 @@ import { leadMagnetsData } from "./components/lead magnet/leadMagnets";
 import { igFunnelData } from "./components/instagram funnel/instagramFunnelData";
 import InstagramFunnel from "./components/instagram funnel/instagramFunnel";
 import SocialLandingPage from "./components/lps/landingPage";
+import VslPage from "./components/vsl/VslPage";
+import ThankYouPage from "./components/vsl/vslThankYou";
 
 export const scroll = new SmoothScroll('a[href*="#"]', {
   speed: 1000,
@@ -152,6 +154,8 @@ const App = () => {
           <Route path="*" element={<NotFound />}></Route>
         </Route>
         <Route element={<LandingPageLayout />}>
+          <Route exact path="/breakdown" element={<VslPage />}></Route>
+          <Route exact path="/thank-you" element={<ThankYouPage />}></Route>
           <Route
             exact
             path="/linkedin-lp"

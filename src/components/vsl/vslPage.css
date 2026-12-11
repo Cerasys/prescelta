@@ -1,0 +1,246 @@
+/* Page Wrapper & Ambient Dark Backdrop */
+.vsl-page {
+  min-height: 100vh;
+  background-color: #0a0a0b;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 64px 24px 96px;
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial,
+    sans-serif;
+  background: radial-gradient(
+    circle at top center,
+    #1c1c1f 0%,
+    #0d0d0e 45%,
+    #050505 100%
+  );
+  background-attachment: fixed;
+  box-sizing: border-box;
+}
+
+/* 1. Above-the-Fold Header */
+.vsl-header {
+  max-width: 860px;
+  width: 100%;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.vsl-eyebrow {
+  display: inline-block;
+  font-size: 1.5rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: #d4d4d8;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 8px 18px;
+  border-radius: 9999px;
+  margin: 0 0 24px;
+}
+
+.vsl-headline {
+  font-size: 3.6rem;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 1.12;
+  margin: 0 0 18px;
+  color: #ffffff;
+}
+
+@media (min-width: 768px) {
+  .vsl-headline {
+    font-size: 5rem;
+  }
+}
+
+.vsl-subheadline {
+  color: #ececec;
+  font-size: 1.8rem;
+  line-height: 1.6;
+  max-width: 620px;
+  margin: 0 auto;
+}
+
+@media (min-width: 768px) {
+  .vsl-subheadline {
+    font-size: 2rem;
+  }
+}
+
+/* 2. Video Player Section with Ambient Glow */
+.vsl-video-section {
+  position: relative;
+  max-width: 920px;
+  width: 100%;
+  margin-bottom: 64px;
+}
+
+/* Matches .lm-glow-effect behind the media container */
+.vsl-video-section::before {
+  content: "";
+  position: absolute;
+  inset: -16px;
+  background: linear-gradient(
+    to top right,
+    rgba(59, 130, 246, 0.14),
+    rgba(168, 85, 247, 0.14)
+  );
+  border-radius: 32px;
+  filter: blur(48px);
+  z-index: 0;
+  pointer-events: none;
+}
+
+.vsl-video-wrapper {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 24px;
+  overflow: hidden;
+  background-color: #050505;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.7);
+}
+
+.vsl-video-player {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+/* Custom Glassmorphic Play Overlay */
+.vsl-play-overlay {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(10, 10, 11, 0.45);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  border: none;
+  color: #ffffff;
+  font-size: 1.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.vsl-play-overlay:hover {
+  background: rgba(10, 10, 11, 0.25);
+}
+
+/* 3. Glassmorphism CTA & Inline Calendar Card */
+.vsl-cta-section {
+  position: relative;
+  z-index: 1;
+  max-width: 760px;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: inset 0 -4px 12px rgba(255, 255, 255, 0.14);
+  padding: 36px 24px;
+  border-radius: 24px;
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  text-align: center;
+  box-sizing: border-box;
+}
+
+@media (min-width: 768px) {
+  .vsl-cta-section {
+    padding: 48px 40px;
+  }
+}
+
+.vsl-cta-header {
+  margin-bottom: 28px;
+}
+
+.vsl-cta-title {
+  font-size: 2.8rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.2;
+  margin: 0 0 12px;
+}
+
+@media (min-width: 768px) {
+  .vsl-cta-title {
+    font-size: 3.4rem;
+  }
+}
+
+.vsl-cta-description {
+  color: #ececec;
+  font-size: 1.7rem;
+  line-height: 1.5;
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+/* Inline Calendar Container */
+.vsl-calendar-embed {
+  width: 100%;
+  border-radius: 16px;
+  overflow: hidden;
+  margin-bottom: 28px;
+  /* Keeps layout stable while Calendly/Cal iframe loads */
+  min-height: 620px;
+}
+
+/* Direct Booking Pill Button (Matches .lm-submit-btn) */
+.vsl-booking-action {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.vsl-booking-link {
+  display: inline-block;
+  width: 100%;
+  max-width: 440px;
+  background-color: #ffffff;
+  color: #000000;
+  font-weight: 700;
+  padding: 18px 28px;
+  border-radius: 9999px;
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 1.8rem;
+  box-sizing: border-box;
+  transition:
+    transform 0.2s ease,
+    background-color 0.2s ease;
+  box-shadow: 0 10px 25px -3px rgba(255, 255, 255, 0.12);
+}
+
+.vsl-booking-link:hover {
+  transform: scale(1.02);
+  background-color: #f4f4f5;
+}
+
+.vsl-booking-link:active {
+  transform: scale(0.98);
+}
+
+.vsl-booking-subtext {
+  font-size: 1.4rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #a1a1aa;
+}
