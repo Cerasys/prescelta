@@ -268,7 +268,7 @@ export default function VslPage() {
               className="vsl-play-overlay"
               onClick={handleOverlayPlay}
             >
-              Click to Watch (5:00)
+              Click to Watch (4:25)
             </button>
           )}
         </div>
